@@ -1,0 +1,743 @@
+[
+  {
+    "slug": "tales-de-mileto",
+    "nome": "Tales de Mileto",
+    "datas": "c. 624–546 a.C.",
+    "origem": "Grécia antiga",
+    "tradicao": "Antiga",
+    "area": "Metafísica e filosofia da natureza",
+    "resumo": "Associado ao início da investigação racional da natureza na tradição filosófica grega.",
+    "bio": "Tales é tradicionalmente apresentado como um dos primeiros pensadores da filosofia grega. As informações sobre sua vida são escassas e chegaram por autores posteriores; por isso, muitos episódios biográficos devem ser tratados com cautela.",
+    "ideias": [
+      "Busca de explicações naturais para os fenômenos",
+      "A água como princípio (arché), segundo a tradição antiga",
+      "Investigação racional da natureza"
+    ],
+    "obras": "Nenhuma obra escrita de autoria segura chegou até nós.",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy — Presocratic Philosophy",
+        "url": "https://plato.stanford.edu/entries/presocratics/"
+      }
+    ]
+  },
+  {
+    "slug": "confucio",
+    "nome": "Confúcio",
+    "datas": "551–479 a.C.",
+    "origem": "China",
+    "tradicao": "Chinesa",
+    "area": "Ética e filosofia política",
+    "resumo": "Pensador central da tradição confuciana, conhecido por sua reflexão sobre virtude, educação e relações sociais.",
+    "bio": "Kongzi, conhecido no Ocidente como Confúcio, viveu durante o período das Primaveras e Outonos. Seus ensinamentos foram transmitidos por discípulos e compilados em textos posteriores, especialmente nos Analectos.",
+    "ideias": [
+      "Ren: humanidade ou benevolência",
+      "Li: ritos, convenções e conduta apropriada",
+      "Educação moral e cultivo pessoal",
+      "Governo pelo exemplo virtuoso"
+    ],
+    "obras": "Os Analectos reúnem ditos e diálogos atribuídos a Confúcio, compilados por seus seguidores.",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy — Confucius",
+        "url": "https://plato.stanford.edu/entries/confucius/"
+      }
+    ]
+  },
+  {
+    "slug": "laozi",
+    "nome": "Laozi",
+    "datas": "Data incerta; tradicionalmente séc. VI–IV a.C.",
+    "origem": "China",
+    "tradicao": "Chinesa",
+    "area": "Metafísica e ética",
+    "resumo": "Figura associada ao Daoismo e à obra Daodejing; sua historicidade e datação são debatidas.",
+    "bio": "Laozi é tradicionalmente considerado o autor do Daodejing. A pesquisa acadêmica discute se o nome designa uma pessoa histórica, uma figura composta ou uma tradição textual desenvolvida ao longo do tempo.",
+    "ideias": [
+      "Dao: caminho ou princípio fundamental",
+      "Wu wei: ação não forçada",
+      "Simplicidade e espontaneidade",
+      "Crítica ao excesso de artifício"
+    ],
+    "obras": "Daodejing (também conhecido como Tao Te Ching), cuja formação textual é objeto de debate.",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy — Daoism",
+        "url": "https://plato.stanford.edu/entries/daoism/"
+      }
+    ]
+  },
+  {
+    "slug": "socrates",
+    "nome": "Sócrates",
+    "datas": "469–399 a.C.",
+    "origem": "Atenas, Grécia",
+    "tradicao": "Antiga",
+    "area": "Ética e epistemologia",
+    "resumo": "Filósofo ateniense cuja prática de questionamento marcou profundamente a filosofia ocidental.",
+    "bio": "Sócrates não deixou escritos conhecidos. Seu pensamento é reconstruído sobretudo a partir de Platão, Xenofonte e Aristófanes, fontes que apresentam retratos diferentes. Foi condenado à morte pela cidade de Atenas.",
+    "ideias": [
+      "Exame crítico das próprias crenças",
+      "Diálogo e refutação",
+      "Busca de definições morais",
+      "Conhecimento da própria ignorância"
+    ],
+    "obras": "Não deixou obras escritas conhecidas. Os diálogos de Platão são uma fonte central, mas não devem ser lidos como transcrições neutras.",
+    "fontes": [
+      {
+        "nome": "Internet Encyclopedia of Philosophy — Socrates",
+        "url": "https://iep.utm.edu/socrates/"
+      }
+    ]
+  },
+  {
+    "slug": "platao",
+    "nome": "Platão",
+    "datas": "c. 427–347 a.C.",
+    "origem": "Atenas, Grécia",
+    "tradicao": "Antiga",
+    "area": "Metafísica, epistemologia e política",
+    "resumo": "Fundador da Academia e autor de diálogos que influenciaram a metafísica, a ética e a teoria política.",
+    "bio": "Platão foi discípulo de Sócrates e fundou a Academia em Atenas. Seus diálogos investigam temas como justiça, conhecimento, alma, linguagem, educação e organização política.",
+    "ideias": [
+      "Teoria das Formas ou Ideias",
+      "Distinção entre conhecimento e opinião",
+      "Alegoria da caverna",
+      "Justiça e educação na pólis"
+    ],
+    "obras": "A República, O Banquete, Fédon, Fedro, Apologia de Sócrates, Timeu e outras obras em forma de diálogo.",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy — Plato",
+        "url": "https://plato.stanford.edu/entries/plato/"
+      }
+    ]
+  },
+  {
+    "slug": "aristoteles",
+    "nome": "Aristóteles",
+    "datas": "384–322 a.C.",
+    "origem": "Estagira, Grécia",
+    "tradicao": "Antiga",
+    "area": "Lógica, ética, metafísica e ciência",
+    "resumo": "Filósofo que sistematizou investigações sobre lógica, natureza, conhecimento, ética e política.",
+    "bio": "Aristóteles estudou na Academia de Platão, foi tutor de Alexandre da Macedônia e fundou sua própria escola, o Liceu. Sua obra influenciou profundamente tradições filosóficas, científicas e teológicas.",
+    "ideias": [
+      "Quatro causas",
+      "Substância, matéria e forma",
+      "Virtude como disposição e hábito",
+      "Ética da vida boa (eudaimonia)",
+      "Silogística"
+    ],
+    "obras": "Ética a Nicômaco, Política, Metafísica, Física, Poética, De Anima e Organon.",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy — Aristotle",
+        "url": "https://plato.stanford.edu/entries/aristotle/"
+      }
+    ]
+  },
+  {
+    "slug": "mozi",
+    "nome": "Mozi",
+    "datas": "c. 470–391 a.C.",
+    "origem": "China",
+    "tradicao": "Chinesa",
+    "area": "Ética e filosofia política",
+    "resumo": "Pensador chinês associado ao moísmo, que defendia cuidado imparcial e avaliação prática das políticas.",
+    "bio": "Mozi viveu no período dos Reinos Combatentes e criticou aspectos dos rituais aristocráticos e das guerras expansionistas. Seus seguidores desenvolveram uma escola com debates éticos, políticos e lógicos.",
+    "ideias": [
+      "Cuidado imparcial (jian ai)",
+      "Crítica à guerra agressiva",
+      "Avaliação das políticas por seus efeitos",
+      "Mérito e competência no governo"
+    ],
+    "obras": "O Mozi é uma coleção de textos associados à escola moísta, formada ao longo do tempo.",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy — Mohism",
+        "url": "https://plato.stanford.edu/entries/mohism/"
+      }
+    ]
+  },
+  {
+    "slug": "nagarjuna",
+    "nome": "Nāgārjuna",
+    "datas": "c. séc. II–III",
+    "origem": "Índia",
+    "tradicao": "Indiana",
+    "area": "Metafísica e filosofia da linguagem",
+    "resumo": "Filósofo budista associado à escola Madhyamaka e à análise da vacuidade.",
+    "bio": "Nāgārjuna é uma figura central da filosofia budista Mahayana. Sua obra examina criticamente a ideia de que as coisas possuam existência independente e essência própria.",
+    "ideias": [
+      "Śūnyatā: vacuidade",
+      "Originação dependente",
+      "Crítica às posições metafísicas fixas",
+      "Caminho do meio"
+    ],
+    "obras": "Mūlamadhyamakakārikā (Versos fundamentais do caminho do meio), entre textos tradicionalmente atribuídos a ele.",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy — Nāgārjuna",
+        "url": "https://plato.stanford.edu/entries/nagarjuna/"
+      }
+    ]
+  },
+  {
+    "slug": "agostinho",
+    "nome": "Agostinho de Hipona",
+    "datas": "354–430",
+    "origem": "Norte da África romana",
+    "tradicao": "Medieval",
+    "area": "Teologia e filosofia",
+    "resumo": "Pensador cristão que articulou temas de memória, tempo, vontade, mal e conhecimento.",
+    "bio": "Agostinho nasceu em Tagaste, no norte da África romana, e tornou-se bispo de Hipona. Sua obra combina elementos da filosofia antiga com a tradição cristã.",
+    "ideias": [
+      "Interioridade e memória",
+      "Reflexão sobre o tempo",
+      "Livre-arbítrio e problema do mal",
+      "Relação entre fé e razão"
+    ],
+    "obras": "Confissões, A Cidade de Deus, Sobre o Livre-Arbítrio e A Trindade.",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy — Augustine",
+        "url": "https://plato.stanford.edu/entries/augustine/"
+      }
+    ]
+  },
+  {
+    "slug": "avicenna",
+    "nome": "Avicena (Ibn Sina)",
+    "datas": "c. 980–1037",
+    "origem": "Pérsia",
+    "tradicao": "Medieval",
+    "area": "Metafísica e filosofia da mente",
+    "resumo": "Filósofo e médico persa cuja obra marcou a filosofia islâmica e a escolástica latina.",
+    "bio": "Avicena produziu uma vasta obra em lógica, medicina, física, psicologia e metafísica. Sua distinção entre essência e existência teve grande influência em debates posteriores.",
+    "ideias": [
+      "Distinção entre essência e existência",
+      "Argumento do ser necessário",
+      "Teoria da alma",
+      "Sistematização da filosofia aristotélica"
+    ],
+    "obras": "O Livro da Cura e O Cânone da Medicina.",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy — Ibn Sina",
+        "url": "https://plato.stanford.edu/entries/ibn-sina/"
+      }
+    ]
+  },
+  {
+    "slug": "averrois",
+    "nome": "Averróis (Ibn Rushd)",
+    "datas": "1126–1198",
+    "origem": "Córdoba, Al-Andalus",
+    "tradicao": "Medieval",
+    "area": "Filosofia e interpretação de Aristóteles",
+    "resumo": "Filósofo, jurista e médico andalusino conhecido por seus comentários sobre Aristóteles.",
+    "bio": "Averróis escreveu comentários extensos sobre Aristóteles e defendeu a legitimidade da investigação filosófica. Seus textos tiveram recepção importante no mundo islâmico e na Europa latina.",
+    "ideias": [
+      "Relação entre filosofia e religião",
+      "Leitura sistemática de Aristóteles",
+      "Demonstração e interpretação",
+      "Debates sobre intelecto"
+    ],
+    "obras": "A Incoerência da Incoerência e comentários sobre obras de Aristóteles.",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy — Ibn Rushd",
+        "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+      }
+    ]
+  },
+  {
+    "slug": "maimonides",
+    "nome": "Maimônides",
+    "datas": "1138–1204",
+    "origem": "Córdoba, Al-Andalus",
+    "tradicao": "Medieval",
+    "area": "Filosofia da religião",
+    "resumo": "Filósofo e médico judeu que discutiu a relação entre tradição religiosa e filosofia aristotélica.",
+    "bio": "Maimônides viveu em diferentes regiões do Mediterrâneo e escreveu em árabe e hebraico. Sua obra procurou articular interpretação judaica, razão filosófica e conhecimento científico de seu tempo.",
+    "ideias": [
+      "Teologia negativa",
+      "Interpretação filosófica das escrituras",
+      "Relação entre razão e revelação",
+      "Ética e lei"
+    ],
+    "obras": "Guia dos Perplexos e Mishné Torá.",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy — Maimonides",
+        "url": "https://plato.stanford.edu/entries/maimonides/"
+      }
+    ]
+  },
+  {
+    "slug": "tomás-de-aquino",
+    "nome": "Tomás de Aquino",
+    "datas": "1225–1274",
+    "origem": "Reino da Sicília",
+    "tradicao": "Medieval",
+    "area": "Metafísica e filosofia da religião",
+    "resumo": "Pensador escolástico que integrou elementos aristotélicos à teologia cristã.",
+    "bio": "Tomás de Aquino foi frade dominicano e professor. Sua obra aborda existência, causalidade, conhecimento, ética, lei e teologia.",
+    "ideias": [
+      "Distinção entre essência e existência",
+      "Cinco vias",
+      "Lei natural",
+      "Relação entre fé e razão"
+    ],
+    "obras": "Suma Teológica, Suma contra os Gentios e comentários filosóficos.",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy — Thomas Aquinas",
+        "url": "https://plato.stanford.edu/entries/aquinas/"
+      }
+    ]
+  },
+  {
+    "slug": "maquiavel",
+    "nome": "Nicolau Maquiavel",
+    "datas": "1469–1527",
+    "origem": "Florença, Itália",
+    "tradicao": "Moderna",
+    "area": "Filosofia política",
+    "resumo": "Pensador renascentista que analisou o poder, a fundação e a manutenção dos Estados.",
+    "bio": "Maquiavel atuou na vida política da República Florentina e escreveu obras de história, política e literatura. Sua análise da política enfatiza conflitos, instituições, contingência e ação humana.",
+    "ideias": [
+      "Virtù e fortuna",
+      "Autonomia relativa da análise política",
+      "Conflito social e instituições",
+      "Fundação e conservação do poder"
+    ],
+    "obras": "O Príncipe, Discursos sobre a primeira década de Tito Lívio e A Arte da Guerra.",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy — Niccolò Machiavelli",
+        "url": "https://plato.stanford.edu/entries/machiavelli/"
+      }
+    ]
+  },
+  {
+    "slug": "rene-descartes",
+    "nome": "René Descartes",
+    "datas": "1596–1650",
+    "origem": "França",
+    "tradicao": "Moderna",
+    "area": "Epistemologia e metafísica",
+    "resumo": "Filósofo e matemático associado ao racionalismo moderno e ao método da dúvida.",
+    "bio": "Descartes procurou fundamentos seguros para o conhecimento por meio da dúvida metódica. Sua obra influenciou a filosofia moderna, a matemática e a ciência.",
+    "ideias": [
+      "Dúvida metódica",
+      "Cogito",
+      "Dualismo entre mente e corpo",
+      "Ideias claras e distintas"
+    ],
+    "obras": "Discurso do Método, Meditações sobre Filosofia Primeira e Princípios da Filosofia.",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy — René Descartes",
+        "url": "https://plato.stanford.edu/entries/descartes/"
+      }
+    ]
+  },
+  {
+    "slug": "john-locke",
+    "nome": "John Locke",
+    "datas": "1632–1704",
+    "origem": "Inglaterra",
+    "tradicao": "Moderna",
+    "area": "Epistemologia e filosofia política",
+    "resumo": "Filósofo empirista que influenciou debates sobre conhecimento, tolerância e governo limitado.",
+    "bio": "Locke escreveu sobre a origem das ideias, a legitimidade do governo e a tolerância religiosa. Seus textos tornaram-se referências no desenvolvimento do liberalismo político.",
+    "ideias": [
+      "Experiência como origem das ideias",
+      "Direitos naturais",
+      "Consentimento dos governados",
+      "Direito de resistência"
+    ],
+    "obras": "Ensaio acerca do Entendimento Humano e Dois Tratados sobre o Governo.",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy — John Locke",
+        "url": "https://plato.stanford.edu/entries/locke/"
+      }
+    ]
+  },
+  {
+    "slug": "david-hume",
+    "nome": "David Hume",
+    "datas": "1711–1776",
+    "origem": "Escócia",
+    "tradicao": "Moderna",
+    "area": "Epistemologia e ética",
+    "resumo": "Filósofo empirista e cético que investigou causalidade, identidade pessoal e fundamentos da moral.",
+    "bio": "Hume foi uma figura central do Iluminismo escocês. Sua análise da experiência questionou justificações tradicionais para a causalidade e examinou o papel dos sentimentos na moral.",
+    "ideias": [
+      "Impressões e ideias",
+      "Problema da indução",
+      "Crítica à causalidade necessária",
+      "Sentimento moral"
+    ],
+    "obras": "Tratado da Natureza Humana, Investigação sobre o Entendimento Humano e Diálogos sobre a Religião Natural.",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy — David Hume",
+        "url": "https://plato.stanford.edu/entries/hume/"
+      }
+    ]
+  },
+  {
+    "slug": "immanuel-kant",
+    "nome": "Immanuel Kant",
+    "datas": "1724–1804",
+    "origem": "Prússia",
+    "tradicao": "Moderna",
+    "area": "Epistemologia, ética e estética",
+    "resumo": "Filósofo que investigou as condições do conhecimento e formulou uma influente ética do dever.",
+    "bio": "Kant viveu em Königsberg e transformou debates modernos sobre razão, experiência, moralidade e estética. Sua filosofia crítica procura examinar os limites e as condições da razão humana.",
+    "ideias": [
+      "Juízos sintéticos a priori",
+      "Fenômeno e coisa em si",
+      "Imperativo categórico",
+      "Autonomia moral"
+    ],
+    "obras": "Crítica da Razão Pura, Crítica da Razão Prática e Crítica da Faculdade de Julgar.",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy — Immanuel Kant",
+        "url": "https://plato.stanford.edu/entries/kant/"
+      }
+    ]
+  },
+  {
+    "slug": "mary-wollstonecraft",
+    "nome": "Mary Wollstonecraft",
+    "datas": "1759–1797",
+    "origem": "Inglaterra",
+    "tradicao": "Moderna",
+    "area": "Filosofia política e feminismo",
+    "resumo": "Pensadora iluminista que defendeu a educação e a igualdade moral e política das mulheres.",
+    "bio": "Wollstonecraft participou dos debates do Iluminismo e da Revolução Francesa. Argumentou que desigualdades entre homens e mulheres eram sustentadas por educação e instituições sociais.",
+    "ideias": [
+      "Igualdade racional e moral",
+      "Educação das mulheres",
+      "Crítica à dependência social",
+      "Direitos e cidadania"
+    ],
+    "obras": "Reivindicação dos Direitos da Mulher e Uma Vindicação dos Direitos dos Homens.",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy — Mary Wollstonecraft",
+        "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+      }
+    ]
+  },
+  {
+    "slug": "arthur-schopenhauer",
+    "nome": "Arthur Schopenhauer",
+    "datas": "1788–1860",
+    "origem": "Alemanha",
+    "tradicao": "Contemporânea",
+    "area": "Metafísica e estética",
+    "resumo": "Filósofo conhecido por sua metafísica da vontade e por sua reflexão sobre sofrimento, arte e compaixão.",
+    "bio": "Schopenhauer desenvolveu uma filosofia influenciada por Kant e por leituras de tradições indianas. Sua obra ganhou reconhecimento amplo sobretudo na segunda metade do século XIX.",
+    "ideias": [
+      "Mundo como representação",
+      "Vontade como fundamento metafísico",
+      "Arte como forma de contemplação",
+      "Compaixão na ética"
+    ],
+    "obras": "O Mundo como Vontade e Representação e Parerga e Paralipomena.",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy — Schopenhauer",
+        "url": "https://plato.stanford.edu/entries/schopenhauer/"
+      }
+    ]
+  },
+  {
+    "slug": "john-stuart-mill",
+    "nome": "John Stuart Mill",
+    "datas": "1806–1873",
+    "origem": "Inglaterra",
+    "tradicao": "Contemporânea",
+    "area": "Ética e filosofia política",
+    "resumo": "Filósofo utilitarista e liberal que escreveu sobre liberdade, representação política e igualdade das mulheres.",
+    "bio": "Mill foi filósofo, economista e parlamentar britânico. Sua obra revisou o utilitarismo e defendeu limites à interferência social e estatal sobre a liberdade individual.",
+    "ideias": [
+      "Princípio do dano",
+      "Utilitarismo",
+      "Liberdade de expressão",
+      "Igualdade política das mulheres"
+    ],
+    "obras": "Sobre a Liberdade, Utilitarismo, Considerações sobre o Governo Representativo e A Sujeição das Mulheres.",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy — John Stuart Mill",
+        "url": "https://plato.stanford.edu/entries/mill/"
+      }
+    ]
+  },
+  {
+    "slug": "karl-marx",
+    "nome": "Karl Marx",
+    "datas": "1818–1883",
+    "origem": "Prússia",
+    "tradicao": "Contemporânea",
+    "area": "Filosofia social, política e economia",
+    "resumo": "Filósofo e crítico da economia política cuja obra analisou capitalismo, classes sociais e transformação histórica.",
+    "bio": "Marx desenvolveu sua obra em diálogo crítico com a filosofia alemã, o socialismo e a economia política. Trabalhou em colaboração intelectual com Friedrich Engels.",
+    "ideias": [
+      "Materialismo histórico",
+      "Crítica da economia política",
+      "Luta de classes",
+      "Alienação e exploração"
+    ],
+    "obras": "O Capital, Manifesto do Partido Comunista (com Engels) e A Ideologia Alemã (com Engels).",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy — Karl Marx",
+        "url": "https://plato.stanford.edu/entries/marx/"
+      }
+    ]
+  },
+  {
+    "slug": "friedrich-nietzsche",
+    "nome": "Friedrich Nietzsche",
+    "datas": "1844–1900",
+    "origem": "Prússia",
+    "tradicao": "Contemporânea",
+    "area": "Ética, cultura e metafísica",
+    "resumo": "Filósofo e filólogo que criticou a moral tradicional e investigou valores, cultura e niilismo.",
+    "bio": "Nietzsche iniciou carreira como filólogo clássico e desenvolveu uma escrita filosófica marcada por aforismos, genealogias e crítica cultural. Sua obra foi interpretada de formas diversas e sofreu apropriações políticas posteriores que exigem contextualização.",
+    "ideias": [
+      "Genealogia da moral",
+      "Crítica dos valores",
+      "Niilismo",
+      "Além-do-homem (Übermensch)",
+      "Eterno retorno"
+    ],
+    "obras": "O Nascimento da Tragédia, A Gaia Ciência, Assim Falou Zaratustra, Além do Bem e do Mal e Genealogia da Moral.",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy — Friedrich Nietzsche",
+        "url": "https://plato.stanford.edu/entries/nietzsche/"
+      }
+    ]
+  },
+  {
+    "slug": "hannah-arendt",
+    "nome": "Hannah Arendt",
+    "datas": "1906–1975",
+    "origem": "Alemanha",
+    "tradicao": "Contemporânea",
+    "area": "Filosofia política",
+    "resumo": "Pensadora política que analisou totalitarismo, ação, liberdade, autoridade e responsabilidade.",
+    "bio": "Arendt nasceu na Alemanha, fugiu do nazismo e desenvolveu sua carreira nos Estados Unidos. Sua obra combina teoria política, história e reflexão sobre a condição humana.",
+    "ideias": [
+      "Ação e espaço público",
+      "Pluralidade",
+      "Totalitarismo",
+      "Banalidade do mal (conceito controverso e frequentemente simplificado)"
+    ],
+    "obras": "As Origens do Totalitarismo, A Condição Humana e Eichmann em Jerusalém.",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy — Hannah Arendt",
+        "url": "https://plato.stanford.edu/entries/arendt/"
+      }
+    ]
+  },
+  {
+    "slug": "simone-de-beauvoir",
+    "nome": "Simone de Beauvoir",
+    "datas": "1908–1986",
+    "origem": "França",
+    "tradicao": "Contemporânea",
+    "area": "Existencialismo e filosofia feminista",
+    "resumo": "Filósofa e escritora que analisou liberdade, opressão, gênero e construção social da condição feminina.",
+    "bio": "Beauvoir participou dos debates existencialistas franceses e produziu obras filosóficas, literárias e autobiográficas. O Segundo Sexo tornou-se referência nos estudos feministas.",
+    "ideias": [
+      "Liberdade situada",
+      "Ambiguidade da existência",
+      "Construção social da feminilidade",
+      "Ética da responsabilidade"
+    ],
+    "obras": "O Segundo Sexo, A Ética da Ambiguidade e Os Mandarins.",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy — Simone de Beauvoir",
+        "url": "https://plato.stanford.edu/entries/beauvoir/"
+      }
+    ]
+  },
+  {
+    "slug": "michel-foucault",
+    "nome": "Michel Foucault",
+    "datas": "1926–1984",
+    "origem": "França",
+    "tradicao": "Contemporânea",
+    "area": "Filosofia social e política",
+    "resumo": "Filósofo que investigou relações entre saber, poder, instituições e formação dos sujeitos.",
+    "bio": "Foucault analisou historicamente práticas e instituições como prisões, hospitais e sistemas de classificação. Seus métodos e conceitos foram amplamente debatidos nas ciências humanas.",
+    "ideias": [
+      "Arqueologia do saber",
+      "Genealogia",
+      "Poder-saber",
+      "Disciplina e biopolítica"
+    ],
+    "obras": "História da Loucura, As Palavras e as Coisas, Vigiar e Punir e História da Sexualidade.",
+    "fontes": [
+      {
+        "nome": "Stanford Encyclopedia of Philosophy — Michel Foucault",
+        "url": "https://plato.stanford.edu/entries/foucault/"
+      }
+    ]
+  },
+  {
+    "slug": "tobias-barreto",
+    "nome": "Tobias Barreto",
+    "datas": "1839–1889",
+    "origem": "Vila de Campos, Sergipe, Brasil",
+    "tradicao": "Brasileira",
+    "area": "Direito, cultura e filosofia",
+    "resumo": "Intelectual da Escola do Recife, associado à renovação do pensamento jurídico e filosófico brasileiro no século XIX.",
+    "bio": "Tobias Barreto foi jurista, crítico e filósofo. Sua atuação intelectual na Escola do Recife dialogou com correntes europeias, especialmente debates sobre cultura, direito e evolução, em contexto brasileiro.",
+    "ideias": [
+      "Crítica ao ecletismo filosófico",
+      "Cultura e direito",
+      "Debate com o positivismo e o naturalismo",
+      "Renovação intelectual brasileira"
+    ],
+    "obras": "Ensaios e textos reunidos em diferentes edições; a bibliografia deve ser conferida em catálogos e edições críticas.",
+    "fontes": [
+      {
+        "nome": "Biblioteca Nacional Digital",
+        "url": "https://bndigital.bn.gov.br/"
+      }
+    ]
+  },
+  {
+    "slug": "farias-brito",
+    "nome": "Farias Brito",
+    "datas": "1862–1917",
+    "origem": "São Benedito, Ceará, Brasil",
+    "tradicao": "Brasileira",
+    "area": "Metafísica e filosofia da religião",
+    "resumo": "Filósofo brasileiro cuja obra discutiu consciência, metafísica, espiritualidade e crítica ao materialismo.",
+    "bio": "Raimundo de Farias Brito foi um dos nomes importantes da filosofia brasileira na passagem do século XIX ao XX. Sua obra dialogou criticamente com o positivismo e o materialismo.",
+    "ideias": [
+      "Centralidade da consciência",
+      "Crítica ao materialismo",
+      "Investigação metafísica",
+      "Filosofia e espiritualidade"
+    ],
+    "obras": "Finalidade do Mundo e A Verdade como Regra das Ações.",
+    "fontes": [
+      {
+        "nome": "PUC-SP — estudos sobre Farias Brito",
+        "url": "https://www.pucsp.br/"
+      }
+    ]
+  },
+  {
+    "slug": "miguel-reale",
+    "nome": "Miguel Reale",
+    "datas": "1910–2006",
+    "origem": "São Bento do Sapucaí, São Paulo, Brasil",
+    "tradicao": "Brasileira",
+    "area": "Filosofia do direito",
+    "resumo": "Jurista e filósofo brasileiro conhecido pela teoria tridimensional do direito.",
+    "bio": "Miguel Reale foi professor, jurista e participante de debates públicos brasileiros. Sua teoria tridimensional compreende o fenômeno jurídico na relação entre fato, valor e norma.",
+    "ideias": [
+      "Teoria tridimensional do direito",
+      "Experiência jurídica",
+      "Cultura e historicidade",
+      "Filosofia do direito"
+    ],
+    "obras": "Filosofia do Direito, Teoria Tridimensional do Direito e O Direito como Experiência.",
+    "fontes": [
+      {
+        "nome": "Academia Brasileira de Letras — Miguel Reale",
+        "url": "https://www.academia.org.br/"
+      }
+    ]
+  },
+  {
+    "slug": "mario-ferreira-dos-santos",
+    "nome": "Mário Ferreira dos Santos",
+    "datas": "1907–1968",
+    "origem": "Tietê, São Paulo, Brasil",
+    "tradicao": "Brasileira",
+    "area": "Metafísica e lógica",
+    "resumo": "Filósofo brasileiro conhecido por um amplo projeto de sistematização filosófica e por sua Enciclopédia de Ciências Filosóficas.",
+    "bio": "Mário Ferreira dos Santos publicou extensa obra voltada à lógica, ontologia, filosofia concreta e sistematização do saber. Sua recepção e classificação acadêmica devem ser apresentadas com análise bibliográfica e contextual.",
+    "ideias": [
+      "Filosofia concreta",
+      "Ontologia",
+      "Lógica",
+      "Sistematização do conhecimento"
+    ],
+    "obras": "Filosofia Concreta e volumes da Enciclopédia de Ciências Filosóficas e Sociais.",
+    "fontes": [
+      {
+        "nome": "Biblioteca Nacional — Catálogo",
+        "url": "https://catalogo.bn.gov.br/"
+      }
+    ]
+  },
+  {
+    "slug": "marilena-chaui",
+    "nome": "Marilena Chaui",
+    "datas": "1941–",
+    "origem": "São Paulo, Brasil",
+    "tradicao": "Brasileira",
+    "area": "História da filosofia e filosofia política",
+    "resumo": "Filósofa e professora brasileira conhecida por estudos sobre Espinosa, democracia, ideologia e cultura.",
+    "bio": "Marilena Chaui é professora e pesquisadora cuja produção inclui história da filosofia moderna e reflexão sobre política e sociedade brasileiras. Sua obra possui ampla circulação acadêmica e pública.",
+    "ideias": [
+      "Leitura de Espinosa",
+      "Democracia e cidadania",
+      "Ideologia e cultura",
+      "Filosofia como reflexão crítica"
+    ],
+    "obras": "Convite à Filosofia, Cultura e Democracia e diversos estudos sobre Espinosa.",
+    "fontes": [
+      {
+        "nome": "Universidade de São Paulo — USP",
+        "url": "https://www.usp.br/"
+      }
+    ]
+  },
+  {
+    "slug": "olavo-de-carvalho",
+    "nome": "Olavo de Carvalho",
+    "datas": "1947–2022",
+    "origem": "Campinas, São Paulo, Brasil",
+    "tradicao": "Brasileira",
+    "area": "Filosofia, crítica cultural e pensamento político",
+    "resumo": "Escritor e polemista brasileiro cuja obra e influência pública são objeto de avaliações divergentes.",
+    "bio": "Olavo de Carvalho publicou livros e ensaios sobre filosofia, religião, cultura e política. Sua presença no debate público brasileiro foi expressiva, mas sua classificação como filósofo acadêmico, a qualidade de seus argumentos e suas interpretações históricas são temas de controvérsia. Um verbete rigoroso deve distinguir autodescrição, produção publicada, recepção e crítica especializada.",
+    "ideias": [
+      "Crítica cultural e política",
+      "Reflexões sobre filosofia e religião",
+      "Ênfase na formação intelectual e leitura dos clássicos",
+      "Controvérsias sobre método, fontes e interpretações"
+    ],
+    "obras": "O Jardim das Aflições, Aristóteles em Nova Perspectiva e outros livros e ensaios.",
+    "fontes": [
+      {
+        "nome": "Catálogo da Biblioteca Nacional",
+        "url": "https://catalogo.bn.gov.br/"
+      },
+      {
+        "nome": "Estudos acadêmicos localizáveis no Google Scholar",
+        "url": "https://scholar.google.com/scholar?q=Olavo+de+Carvalho+estudo+acad%C3%AAmico"
+      }
+    ]
+  }
+]
